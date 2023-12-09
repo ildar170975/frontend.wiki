@@ -72,10 +72,10 @@ td
 <body link="#0563C1" vlink="#954F72">
 
 
-  | dark_mode:     not defined | dark_mode:     false | dark_mode:     true
+  | dark_mode: not defined | dark_mode: false | dark_mode: true
 -- | -- | -- | --
-light theme | controls=light     map=light | controls=light     map=light | controls=light     map=dark
-dark theme | controls=dark     map=dark | controls=dark     map=light | controls=dark     map=dark
+light theme | controls=light<br>map=light | controls=light<br>map=light | controls=light<br>map=dark
+dark theme | controls=dark<br>map=dark | controls=dark<br>map=light | controls=dark<br>map=dark
 
 
 
